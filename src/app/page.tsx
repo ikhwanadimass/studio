@@ -31,7 +31,7 @@ export default function Home() {
             Digital Solution for <span className="text-primary">Young Creators</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto px-4">
-            Dapatkan akses layanan premium dengan harga pelajar. Proses kilat dan garansi penuh.
+            langganan canva ditemani musik dari apple music
           </p>
         </section>
 

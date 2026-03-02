@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "canva-prod",
+      "description": "Canva Premium Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1649091245823-18be815da4f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW52YSUyMGxvZ298ZW58MHx8fHwxNzcyNDM0NjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canva logo"
+    },
+    {
+      "id": "applemusic-prod",
+      "description": "Apple Music Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1585700072131-f7c76261fbb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcHBsZSUyMG11c2ljfGVufDB8fHx8MTc3MjQzNDYzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apple music"
+    }
+  ]
 }
