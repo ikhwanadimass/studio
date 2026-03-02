@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "canva-prod",
+      "description": "Canva Premium Subscription",
+      "imageUrl": "https://picsum.photos/seed/canva/600/400",
+      "imageHint": "graphic design software"
+    },
+    {
+      "id": "applemusic-prod",
+      "description": "Apple Music Subscription",
+      "imageUrl": "https://picsum.photos/seed/music/600/400",
+      "imageHint": "music streaming"
+    }
+  ]
+}
